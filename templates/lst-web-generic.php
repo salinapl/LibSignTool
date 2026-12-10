@@ -5,6 +5,8 @@
                 margin: 0;
                 padding: 0;
                 overflow: hidden; /* Prevents double scrollbars */
+                scrollbar-width: none;
+                -ms-overflow-style: none;
             }
 
             iframe {
@@ -13,10 +15,11 @@
                 width: 100%;
                 height: 100%;
                 border: none;
+                scrollbar-width: none;
             }
         </style>
     <?php endslot() ?>
     <?php slot() ?>
-        <iframe src="<?= $page->embed()->toUrl() ?>" scrolling="no"></iframe>
+        <iframe src="<?= $page->embed()->toUrl() ?>"></iframe>
     <?php endslot() ?>
 <?php endsnippet() ?>
