@@ -10,7 +10,7 @@ Kirby::plugin('salinapl/libsigntool', [
         'fields/lst-tags' => __DIR__ . '/blueprints/lst-tags.yml',
         'files/lst-slide' => __DIR__ . '/blueprints/lst-slide.yml',
         'pages/lst-placeholder' => __DIR__ . '/blueprints/lst-placeholder.yml',
-        'pages/lst-slideshows' => __DIR__ . '/blueprints/slideshows.yml',
+        'pages/lst-slideshows' => __DIR__ . '/blueprints/lst-slideshows.yml',
         'pages/lst-slideshow' => __DIR__ . '/blueprints/slideshow.yml',
         'pages/lst-web-goal-bar' => __DIR__ . '/blueprints/lst-web-goal-bar.yml',
         'pages/lst-web-goal-img' => __DIR__ . '/blueprints/lst-web-goal-img.yml',
@@ -33,7 +33,7 @@ Kirby::plugin('salinapl/libsigntool', [
         'lst-web-generic' => __DIR__ . '/templates/lst-web-generic.php',
         'lst-opac' => __DIR__ . '/templates/lst-opac.php',
         'lst-slideshow' => __DIR__ . '/templates/slideshow.php',
-        'lst-slideshows' => __DIR__ . '/templates/slideshows.php'
+        'lst-slideshows' => __DIR__ . '/templates/lst-slideshows.php'
     ],
     'snippets' => [
         'lst-layout' => __DIR__ . '/snippets/lst-layout.php',

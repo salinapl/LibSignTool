@@ -38,10 +38,13 @@ fields:
       - lst-web-generic
 columns:
   - width: 1/1
-    - defaults
-    - tags
+    fields:
+      - defaults
+      - tags
   - width: 2/3
-    - slideshows
+    fields:
+      - slideshows
   - width: 1/3
-    - slideGalleries
-    - webslides      
+    fields:
+      - slideGalleries
+      - webslides      
