@@ -2,7 +2,7 @@ options:
     changeTemplate:
       - lst-placeholder
       - lst-slideshows
-sections:
+fields:
   placeholder:
     type: info
     theme: negative

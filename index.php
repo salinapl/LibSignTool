@@ -16,6 +16,7 @@ Kirby::plugin('salinapl/libsigntool', [
         'pages/lst-web-goal-img' => __DIR__ . '/blueprints/lst-web-goal-img.yml',
         'pages/lst-web-events' => __DIR__ . '/blueprints/lst-web-events.yml',
         'pages/lst-web-error' => __DIR__ . '/blueprints/lst-web-error.yml',
+        'pages/lst-web-generic' => __DIR__ . '/blueprints/lst-web-generic.yml',
         'pages/lst-opac' => __DIR__ . '/blueprints/lst-opac.yml',
         'pages/lst-gallery' => __DIR__ . '/blueprints/lst-gallery.yml',
 
@@ -29,6 +30,7 @@ Kirby::plugin('salinapl/libsigntool', [
         'lst-web-events' => __DIR__ . '/templates/lst-web-events.php',
         'lst-web-goal-bar' => __DIR__ . '/templates/lst-web-goal-bar.php',
         'lst-web-goal-img' => __DIR__ . '/templates/lst-web-goal-img.php',
+        'lst-web-generic' => __DIR__ . '/templates/lst-web-generic.php',
         'lst-opac' => __DIR__ . '/templates/lst-opac.php',
         'lst-slideshow' => __DIR__ . '/templates/slideshow.php',
         'lst-slideshows' => __DIR__ . '/templates/slideshows.php'
