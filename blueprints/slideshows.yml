@@ -41,3 +41,4 @@ columns:
           - lst-web-goal2
           - lst-web-events
           - lst-web-error
+          - lst-web-generic
