@@ -3,9 +3,9 @@ icon: 🖼️
 status:
   draft: true
   listed: true
-sections:
+fields:
   slides:
-    type: files
+    type: filelist
     layout: cards
     batch: true
     template: lst-slide
