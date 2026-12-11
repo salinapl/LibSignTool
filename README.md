@@ -22,7 +22,7 @@ Originally forked from [catsoup11789/LibraryDigitalSignage](https://github.com/c
 - Recurring slides that only activate one day a week
 - Event period that can append or replace slides during an event period
 
-# URL Flags
+### URL Flags
 
 Certain flags can be added to the end of the URL to utilize various features.
 
@@ -31,7 +31,7 @@ Certain flags can be added to the end of the URL to utilize various features.
 
 You can also combine flags, e.g. `?orientation=landscape&rotate=180` would result in a landscape slide that is rotated 180 degrees for a screen mounted upside-down. At this time you cannot change the direction flickity transitions the slides, so it's kinda random based on a combination of orientation and rotation used.
 
-# Plugins
+## Plugins
 
 check out [lst-calendar](https://github.com/salinapl/lst-calendar) for a companion plugin that adds a calendar view to the running slides.
 
