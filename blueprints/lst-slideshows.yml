@@ -13,12 +13,12 @@ fields:
     type: tags
   slideshows:
     label: Slideshows
-    type: pages
+    type: pagelist
     template:
       - lst-slideshow
   slideGalleries:
     label: Shared Slide Galleries
-    type: pages
+    type: pagelist
     layout: cardlets
     template:
       - lst-gallery
@@ -29,7 +29,7 @@ fields:
       query: page.previewImage
   webslides:
     label: Web Slides
-    type: pages
+    type: pagelist
     template:
       - lst-web-goal
       - lst-web-goal2
