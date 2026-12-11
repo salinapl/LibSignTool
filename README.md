@@ -9,19 +9,31 @@ Originally forked from [catsoup11789/LibraryDigitalSignage](https://github.com/c
 
 ## Features
 
-
-
 - Auto Detection of Landscape or Portrait Display for default campaign (Image Slides Only)
 - Smart asset management: resizes uploaded images to proper size before loading
-- Manually Choose orientation via URL Path
+- Manually Choose orientation via URL Path (all 4 orientations including flipped directions for rotated screens)
 - Capability for multiple slideshow campaigns organized by a tagging system
 - Web-based live slides for tasks such as calendar events or event goals
 - Video slides
 - Capability for multiple source image galleries
 - Built-in Greeter (OPAC) page with easily customizable Link Buttons
+- OPAC Link buttons have integrated icons using Remix Icon
 - Start and stop date and time system for pre-planning when Campaigns should start and end
 - Recurring slides that only activate one day a week
 - Event period that can append or replace slides during an event period
+
+# URL Flags
+
+Certain flags can be added to the end of the URL to utilize various features.
+
+- `?orientation=landscape` or `?orientation=portrait` - tells the slide builder which slide set to build from, either the landscape or portrait slides.
+- `?rotate=90`,`?rotate=180`, or `?rotate=270` - Rotates the selected slide set. 
+
+You can also combine flags, e.g. `?orientation=landscape&rotate=180` would result in a landscape slide that is rotated 180 degrees for a screen mounted upside-down. At this time you cannot change the direction flickity transitions the slides, so it's kinda random based on a combination of orientation and rotation used.
+
+# Plugins
+
+check out [lst-calendar](https://github.com/salinapl/lst-calendar) for a companion plugin that adds a calendar view to the running slides.
 
 ## Download and Install
 
