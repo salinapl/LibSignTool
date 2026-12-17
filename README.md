@@ -42,12 +42,10 @@ This repository only contains the content pages of the site, you will need to do
 1. Before Starting, please check that your webserver meets Kirbys minimum requirements **[listed here](https://getkirby.com/docs/guide/quickstart#requirements)** and read the provided getting started documentation.
 1. Download the latest release of **[Kirby Plainkit](https://github.com/getkirby/plainkit)**
 1. Extract the plainkit to your Website Folder
-1. Download the latest release of LibSignTool from the **[releases page](https://github.com/salinapl/LibSignTool/releases)**
-1. Extract LibSignTool into the plainkit-main folder
-1. Some files may ask to be overwritten, approve all overwrites.
-1. Make sure hidden files such as .htaccess copied over, as these are required for the site to operate correctly.
-1. Start your webserver and navigate to **yourdomain.example.com/location-of-kirbycms-install/panel** and you will be asked to create an account.
-1. After creating the account, you will be able to log in and start adding images to create a campaign. The download includes example pages to get started, but you can edit or remove these pages as long as you replace them with ones using the same or similar templates. Doing more than that will require knowledge of how Kirby works. Examples of what templates do what will be provided later in this document.
+1. Download the latest release of aag-rooms from the **[releases page](https://github.com/salinapl/LibSignTool/releases)**
+1. Extract aag-rooms into the plainkit-main site/plugins folder (it should get it's own folder, name doesn't matter but its reccomended format is `<plugin-name>-<version-number>` eg `libsigntool-6.0.3`)
+1. Start your webserver and navigate to **yourdomain.example.com/location-of-kirbycms-install/panel** and you will be asked to create an account. Follow setup directions provided by KirbyCMS as these are subject to change.
+1. After creating the account, you will be able to log in and start adding pages to the site. To begin you need to add a page that uses the "slideshows" template provided by the plugin. While the page name shouldn't matter, most of our code has been tested with the slideshows page being called "slideshows"
 
 ## Backing up and Installing new Versions
 
